@@ -1,3 +1,5 @@
+![Snipe HarfBuzz](snipe-harfbuzz-wordmark.png)
+
 # harfbuzz-subset-sys
 
 Rust bindings to the HarfBuzz subsetter, built from this repository's own
@@ -17,7 +19,7 @@ nothing outside `rust/`.
 Depend on it by git URL and a full commit sha:
 
 ```toml
-harfbuzz-subset-sys = { git = "https://github.com/storytold/harfbuzz.git", rev = "<sha>" }
+harfbuzz-subset-sys = { git = "https://github.com/steve12345585/snipe-harfbuzz.git", rev = "<sha>" }
 ```
 
 The package reads `../../src`, so it builds only from a checkout of the whole
