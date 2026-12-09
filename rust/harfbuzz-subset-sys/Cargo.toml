@@ -5,7 +5,7 @@ version = "0.1.0+harfbuzz-15.0.0"
 edition = "2024"
 # The Rust code is MIT; the HarfBuzz source it compiles (../../src) is HarfBuzz's "Old MIT" licence (../../COPYING).
 license = "MIT AND MIT-Modern-Variant"
-repository = "https://github.com/storytold/harfbuzz"
+repository = "https://github.com/steve12345585/snipe-harfbuzz"
 publish = false
 links = "harfbuzz-subset"
 
