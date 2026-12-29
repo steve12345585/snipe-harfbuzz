@@ -1,5 +1,5 @@
 [package]
-name = "harfbuzz_rust"
+name = "snipe-harfbuzz-rust"
 edition = "2021"
 rust-version = "1.87.0"
 
@@ -11,7 +11,7 @@ skrifa = { version = "0.49.*", optional = true, default-features = false, featur
 smallvec = { version = "1.*", optional = true }
 
 [lib]
-name = "harfbuzz_rust"
+name = "snipe-harfbuzz-rust"
 path = "lib.rs"
 crate-type = ["staticlib"]
 

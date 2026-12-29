@@ -1,5 +1,5 @@
 [package]
-name = "harfbuzz-subset-sys"
+name = "snipe-harfbuzz-subset-sys"
 description = "The HarfBuzz subsetter, built from this repository's src/: raw declarations and safe wrappers for the calls a font subsetter makes. Native only."
 version = "0.1.0+harfbuzz-15.0.0"
 edition = "2024"
